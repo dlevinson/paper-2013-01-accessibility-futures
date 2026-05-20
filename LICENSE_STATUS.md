@@ -1,6 +1,6 @@
 # License Status: Accessibility Futures
 
-Generated: 2026-05-20 14:46:37 AEST
+Generated: 2026-05-20 15:23:47 AEST
 
 Recorded license/access note from the verified audit row: Selected local derived spreadsheets appear suitable for public archive with provenance; report and paper remain subject to repository/publisher terms.
 
