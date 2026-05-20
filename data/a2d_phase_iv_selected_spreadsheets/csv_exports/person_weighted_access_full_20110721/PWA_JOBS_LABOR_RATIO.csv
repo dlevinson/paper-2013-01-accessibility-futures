@@ -1,0 +1,22 @@
+Ratio = Person weighted accessibility to jobs in 20 minutes  / Person weighted accessibility to population in 20 minutes,,,,,,,,,Person weighted accessibility to population in 20 minutes,,,,,,,
+,,Network,,,,,,,,,Network,,,,,
+Land Use,,Free flow conditions,Existing from Metcouncil (2009),Anticipated from Metcouncil (2030),Bus & Rail Transit (no highways),Diamond Lane Network,Congestion Pricing,,Land Use,,Free flow conditions,Existing from Metcouncil (2009),Anticipated from Metcouncil (2030),Bus & Rail Transit (no highways),Diamond Lane Network,Congestion Pricing
+,,N0,N1,N2,N3,N4,N5,,,,N0,N1,N2,N3,N4,N5
+Existing from Metcouncil (2009),L_E,0.8117471577115475,0.9894463029787092,0.9739459018939678,,1.0894323022276509,,,Existing from Metcouncil (2009),LE,LEN0_J20,LEN1_J20,LEN2_J20,LEN3_J20,LEN4_J20,LEN5_J20
+Anticipated from Metcouncil (2030),L_F,1.1127279189128496,0.9453748798619962,0.9179662998958333,,1.1352929771774511,,,Anticipated from Metcouncil (2030),LF,LFN0_J20,LFN1_J20,LFN2_J20,LFN3_J20,LFN4_J20,LFN5_J20
+Centralized population - Centralized employment,L_CC,1.1226542693405024,0.9758539642836885,0.9550735395960477,,1.1771905924085246,,,Centralized population - Centralized employment,LCC,LCCN0_J20,LCCN1_J20,LCCN2_J20,LCCN3_J20,LCCN4_J20,LCCN5_J20
+Centralized population - Decentralized employment,L_CD,1.1207790177715768,0.9699329099089795,0.9608920428204288,,1.149428790255736,,,Centralized population - Decentralized employment,LCD,LCDN0_J20,LCDN1_J20,LCDN2_J20,LCDN3_J20,LCDN4_J20,LCDN5_J20
+Decentralized population - Centralized employment,L_DC,1.1135352702731567,0.8886776703623689,0.6994199601103034,,1.1315381346039382,,,Decentralized population - Centralized employment,LDC,LDCN0_J20,LDCN1_J20,LDCN2_J20,LDCN3_J20,LDCN4_J20,LDCN5_J20
+Decentralized population - Decentralized employment,L_DD,1.1113206415235115,0.9417134560445046,0.916608477021159,,1.1267591077839365,,,Decentralized population - Decentralized employment,LDD,LDDN0_J20,LDDN1_J20,LDDN2_J20,LDDN3_J20,LDDN4_J20,LDDN5_J20
+,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,
+Person weighted accessibility to jobs in 30 minutes,,,,,,,,,Person weighted accessibility to population in 30 minutes,,,,,,,
+,,Network,,,,,,,,,Network,,,,,
+Land Use,,Free flow conditions,Existing from Metcouncil (2009),Anticipated from Metcouncil (2030),Bus & Rail Transit (no highways),Diamond Lane Network,Congestion Pricing,,Land Use,,Free flow conditions,Existing from Metcouncil (2009),Anticipated from Metcouncil (2030),Bus & Rail Transit (no highways),Diamond Lane Network,Congestion Pricing
+,,N0,N1,N2,N3,N4,N5,,,,N0,N1,N2,N3,N4,N5
+Existing from Metcouncil (2009),L_E,0.8691787063794821,1.0415376343229859,1.0308921837632754,,1.029947430726724,,,Existing from Metcouncil (2009),LE,LEN0_J30,LEN1_J30,LEN2_J30,LEN3_J30,LEN4_J30,LEN5_J30
+Anticipated from Metcouncil (2030),L_F,1.1098998047452926,0.98998905239508,0.965551821128691,,0.9714198700648407,,,Anticipated from Metcouncil (2030),LF,LFN0_J30,LFN1_J30,LFN2_J30,LFN3_J30,LFN4_J30,LFN5_J30
+Centralized population - Centralized employment,L_CC,1.117766145842121,1.0339417841891183,1.022486797223736,,1.0200807869708397,,,Centralized population - Centralized employment,LCC,LCCN0_J30,LCCN1_J30,LCCN2_J30,LCCN3_J30,LCCN4_J30,LCCN5_J30
+Centralized population - Decentralized employment,L_CD,1.1181649069866124,1.0425295826702485,1.034019359909373,,1.0385434829405833,,,Centralized population - Decentralized employment,LCD,LCDN0_J30,LCDN1_J30,LCDN2_J30,LCDN3_J30,LCDN4_J30,LCDN5_J30
+Decentralized population - Centralized employment,L_DC,1.1088548154653655,0.9305743639703888,0.837778776432575,,0.9190689238339383,,,Decentralized population - Centralized employment,LDC,LDCN0_J30,LDCN1_J30,LDCN2_J30,LDCN3_J30,LDCN4_J30,LDCN5_J30
+Decentralized population - Decentralized employment,L_DD,1.109163483389093,0.9848295730290925,0.9653217801243591,,0.9697815757809498,,,Decentralized population - Decentralized employment,LDD,LDDN0_J30,LDDN1_J30,LDDN2_J30,LDDN3_J30,LDDN4_J30,LDDN5_J30

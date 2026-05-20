@@ -1,0 +1,4 @@
+timestamp,action,target,result
+2026-05-19 14:46:53 AEST,read_paper_text,paper/tgis12024.pdf,"Paper describes land-use/network scenarios, SAND/SUE highway skims, transit schedules, TAZ matrices, and person-weighted accessibility."
+2026-05-19 14:46:53 AEST,inventory_project_folder,/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4,"Found selected nested A2D Phase IV spreadsheets and verified-stations text; many report/map PDFs are public documentation, not GitHub data payload."
+2026-05-19 14:46:53 AEST,verify_public_report_link,https://www.cts.umn.edu/research/project/using-twin-cities-destinations-and-their-accessibility-as-a-multimodal-planning-tool,CTS page lists the project and links the 2012 report; UMN Digital Conservancy HDL is the report record.

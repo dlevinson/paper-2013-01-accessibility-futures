@@ -1,0 +1,13 @@
+asset,decision,reason
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul July 21/PersonWeightedAccess.xlsx,copy_selected,Full TAZ-level accessibility workbook and person-weighted accessibility summary sheets.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul July 21/PWA_samecategweight.xlsx,copy_selected,Alternate person-weighted accessibility workbook using same-category weights.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul July 21/Weight.xlsx,copy_selected,Scenario/network weighting workbook with summary and per land-use/network sheets.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul Aug 31/PWA-woMC082511.xlsx,copy_selected,Person-weighted accessibility summary including congestion-pricing without Met Council comparison column.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul Aug 31/Weight082511.xlsx,copy_selected,Compact final weight summary including N5 without Met Council comparison.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul July 21/Lengths.xlsx,copy_selected,Network length summary for base and transit expansion scenarios.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Paul July 14/PWAsummary.xlsx,copy_selected,Compact person-weighted accessibility summary; duplicate July 7 copy omitted by checksum.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/Working Notes/Work/AllStations_Verified.txt,copy_selected,Verified station identifier list used in the working notes.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/A2D Phase 4 Final Report/AndersonRept-Main-3.pdf,link_public_report_not_copy,The A2D Phase IV report is public in the UMN/CTS repository; documentation links to the HDL/CTS page rather than duplicating a large report PDF.
+/Users/dlev2617/Documents/Projects-Completed/MnDOT-A2D phase 4/A2D Phase 4 Final Report/AndersonRept-Appendices/AndersonRept-Appendices.pdf,do_not_copy,Large public appendix PDF and map figures; not raw source/GIS data and not needed as a GitHub data payload.
+raw source GIS and network inputs,not_held_not_blocking,User confirmed raw source/GIS files are not held for this reduced paper/project; data and networks are public/digitized and described in the paper/report.
+SAND / sand-js,link_as_shared_dependency_only,SAND is a shared modeling dependency; it is not copied into this paper package.

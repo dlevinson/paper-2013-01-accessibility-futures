@@ -1,0 +1,17 @@
+,N0,N1,N2,N4,N5,N5 w/o MC,T1,T2,T3,T4,,,,,,,
+LE,262347,224397,228370,247019,229578,252216,49019,,,48311,,,,,,,
+LF,297195,241551,243692,282844,245483,279244,53086,,,53151,,,,,,,
+LCC,363043,298638,297702,339995,297480,347069,93520,,,90440,,,,,,,
+LCD,330498,272397,276567,311168,278506,305984,70925,,,69730,,,,,,,
+LDC,304451,237078,241134,292570,243423,289531,55251,,,54322,,,,,,,
+LDD,283581,230111,233446,270430,235408,267829,42971,,,44318,,,,,,,
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,Free flow conditions,Existing from Metcouncil (2009),Anticipated from Metcouncil (2030),Diamond Lane Network,Congestion Pricing,2030 Base Transit
+,,,,,,,,,,,,N0,N1,N2,N4,N5,T1
+,,,,,,,,,,Existing from Metcouncil (2009),LE,262347,224397,228370,247019,229578,49019
+,,,,,,,,,,Anticipated from Metcouncil (2030),LF,297195,241551,243692,282844,245483,53086
+,,,,,,,,,,Centralized population - Centralized employment,LCC,363043,298638,297702,339995,297480,93520
+,,,,,,,,,,Centralized population - Decentralized employment,LCD,330498,272397,276567,311168,278506,70925
+,,,,,,,,,,Decentralized population - Centralized employment,LDC,304451,237078,241134,292570,243423,55251
+,,,,,,,,,,Decentralized population - Decentralized employment,LDD,283581,230111,233446,270430,235408,42971
