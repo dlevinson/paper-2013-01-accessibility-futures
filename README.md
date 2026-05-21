@@ -11,7 +11,7 @@
 
 ## Archive Status
 
-- Pipeline recommendation: `READY-TO-UPLOAD/PUBLIC`
+- Pipeline recommendation: `UPLOADED`
 - Audit upload action: `upload_candidate`
 - Rights status: `likely_clear_with_provenance`
 - Controlled access status: `none`
@@ -45,7 +45,7 @@ The package is public-ready for the selected derived spreadsheets and metadata. 
 
 Generated: 2026-05-21 20:04:48 AEST
 
-- Pipeline: `READY-TO-UPLOAD/PUBLIC`
+- Pipeline: `UPLOADED`
 - Sidecars added/updated: `PACKAGE_STATUS.md`, `PACKAGE_MANIFEST.csv`, `LICENSE_STATUS.md`.
 - Paper reference copies are for local audit convenience and are not public-upload assets without rights review.
 - Final GitHub upload should use the manifest include statuses and the license-status note.
