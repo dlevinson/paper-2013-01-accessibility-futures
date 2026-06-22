@@ -1,5 +1,9 @@
 # Accessibility Futures
 
+## Contribution
+
+This paper demonstrates how accessibility can evaluate future land-use and transportation scenarios on a common performance basis. Applying the method to the Twin Cities, it compares highway and transit networks side by side and shows that concentrating population and employment growth near the metropolitan center produces the strongest accessibility outcomes.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2013-01`
